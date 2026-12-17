@@ -1,0 +1,15 @@
+name: MonPluginBestiary
+version: 1.0.0
+main: monpluginbestiary\Main
+api: 5.0.0
+src-namespace-prefix: monpluginbestiary
+commands:
+  bestiaire:
+    description: Ouvre le bestiaire et permet de choisir une forme
+    usage: /bestiaire
+    permission: monpluginbestiary.command.bestiaire
+permissions:
+  monpluginbestiary.command.bestiaire:
+    default: true
+  monpluginbestiary.command.bestiaire.spawn:
+    default: op
